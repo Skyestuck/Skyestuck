@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Skyestuck
 - 👀 I’m interested in game development
-- 🌱 I’m currently learning how to use Gamemaker Studio 2 and Godot
+- 🌱 I’m currently learning how to use Godot, FL Studio, and Blender
 - 💞️ I’m looking to collaborate on game development projects
 - 📫 How to reach me: @skyestuck on Discord
 - 😄 Pronouns: He/Him
